@@ -1,0 +1,78 @@
+{
+    "data": {
+        "User": {
+            "statistics": {
+                "anime": {
+                    "count": 128,
+                    "episodesWatched": 4615,
+                    "minutesWatched": 110292,
+                    "meanScore": 0,
+                    "genres": [
+                        {
+                            "genre": "Action",
+                            "count": 88
+                        },
+                        {
+                            "genre": "Drama",
+                            "count": 71
+                        },
+                        {
+                            "genre": "Adventure",
+                            "count": 65
+                        },
+                        {
+                            "genre": "Supernatural",
+                            "count": 52
+                        },
+                        {
+                            "genre": "Fantasy",
+                            "count": 45
+                        },
+                        {
+                            "genre": "Comedy",
+                            "count": 40
+                        }
+                    ]
+                }
+            }
+        },
+        "MediaListCollection": {
+            "lists": [
+                {
+                    "entries": [
+                        {
+                            "progress": 138,
+                            "media": {
+                                "episodes": 201,
+                                "title": {
+                                    "english": "Gintama",
+                                    "romaji": "Gintama"
+                                }
+                            }
+                        },
+                        {
+                            "progress": 9,
+                            "media": {
+                                "episodes": 10,
+                                "title": {
+                                    "english": "BLEACH: Thousand-Year Blood War - The Calamity",
+                                    "romaji": "BLEACH: Sennen Kessen-hen - Kashin-tan"
+                                }
+                            }
+                        },
+                        {
+                            "progress": 9,
+                            "media": {
+                                "episodes": 11,
+                                "title": {
+                                    "english": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+                                    "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}
