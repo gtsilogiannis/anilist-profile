@@ -1,0 +1,2 @@
+# Exact version of a tested install (2026-12-02: Linux, Python 3.13).
+Pillow==13.0.0
